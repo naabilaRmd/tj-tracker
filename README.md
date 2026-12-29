@@ -8,6 +8,10 @@ A collaborative project focused on public transportation data analysis and docum
 
 TJ Tracker is a collaborative project related to public transportation. This repository serves as documentation of the project, including its website, presentation, and analytical contributions.
 
+## Website Preview
+
+![TJ Tracker Website Preview](images/tj-tracker-preview.png)
+
 ## Live Website
 
 Explore the project here:
